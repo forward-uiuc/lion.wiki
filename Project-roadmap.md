@@ -1,4 +1,0 @@
-- Transform from SQL database to NoSQL(Neo4j)
-- split project into microservices (i.e. one for query resolution)
-- automate creation of new data sources
-- third-party tool integration
